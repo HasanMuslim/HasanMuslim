@@ -1,0 +1,70 @@
+name: Charts and cards
+
+on:
+  schedule:
+    - cron: "15 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "assets/skills.json"
+      - "assets/langmix.json"
+      - "assets/projects.json"
+      - "scripts/radar.py"
+      - "scripts/cards.py"
+      - ".github/workflows/charts.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+jobs:
+  charts:
+    runs-on: ubuntu-latest
+    env:
+      # Step-level if: can only see job-level env, so the secret is exposed here.
+      METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Skill radar
+        run: python scripts/radar.py --data assets/skills.json -o assets/radar
+
+      - name: Language radar
+        run: python scripts/radar.py --data assets/langmix.json -o assets/radar-langs --values
+
+      # Language share across every repo I contribute to, private and org ones
+      # included. Needs METRICS_TOKEN (a PAT that can read those repos); without
+      # it the committed assets/languages.json is kept as is.
+      - name: Language totals
+        if: ${{ env.METRICS_TOKEN != '' }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: python scripts/languages.py --user "${{ github.repository_owner }}" --out assets/languages.json
+
+      # METRICS_TOKEN is preferred; the built-in token is the fallback and may
+      # leave out the contribution tiles.
+      - name: Stats, language and repo cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/cards.py \
+            --user "${{ github.repository_owner }}" \
+            --projects assets/projects.json \
+            --out assets
+
+      - name: Commit if changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/radar-*.svg assets/card-*.svg assets/languages.json
+          git diff --staged --quiet || git commit -m "chore: refresh charts and cards"
+          git pull --rebase
+          git push
