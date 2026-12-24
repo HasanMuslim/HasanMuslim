@@ -41,7 +41,7 @@ I like turning raw data into systems that actually do something useful.
 - 🏭 Previously interned as a **Computer Programmer at Toyota Motor Manufacturing Türkiye** (IoT, Toyota Production System) and as an **AI Developer at Aksigorta** (speech-to-text with speaker recognition and a chatbot).
 - 🤖 Working on **AI & machine learning**: forecasting, classification, NLP and LLM-powered features.
 - 🗄️ Building **data pipelines and APIs**: MongoDB, Flask, Node.js/Express and gRPC services.
-- 📱 Building **Flutter** apps at MotiveX, and shipped an AI-assisted **Android** app in Kotlin (spaced repetition + GPT-written stories).
+- 📱 Building **Flutter** apps at MotiveX, and shipped an AI-assisted **Android** app in Kotlin.
 - 🦾 Curious about **robotics and embedded systems**, where software meets the physical world.
 - 🌱 Always learning, building and shipping.
 
@@ -51,7 +51,14 @@ I like turning raw data into systems that actually do something useful.
 
 ## tech stack
 
-<img src="https://skillicons.dev/icons?i=dart,flutter,ts,python,js,java,kotlin,nodejs,express,vue,flask,sklearn,mongodb,postgres,firebase,docker,git,github,androidstudio,vscode&perline=10" alt="tech stack">
+<table>
+<tr><td align="right"><b>Languages</b></td><td><img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"></td></tr>
+<tr><td align="right"><b>Mobile</b></td><td><img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"> <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android"> <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=black" alt="Android Studio"> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"></td></tr>
+<tr><td align="right"><b>AI &amp; Data</b></td><td><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/XGBoost%20·%20LSTM-2E3440?style=flat-square" alt="XGBoost · LSTM"></td></tr>
+<tr><td align="right"><b>Backend &amp; Web</b></td><td><img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"> <img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square" alt="gRPC"> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=black" alt="Vue.js"></td></tr>
+<tr><td align="right"><b>Databases</b></td><td><img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"></td></tr>
+<tr><td align="right"><b>DevOps &amp; Tools</b></td><td><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"></td></tr>
+</table>
 
 </div>
 
