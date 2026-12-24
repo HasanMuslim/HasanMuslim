@@ -1,0 +1,13 @@
+{
+  "title": "Skill Radar",
+  "_comment": "Self-rated, 0-100. Edit and push; the Charts workflow redraws the radar.",
+  "axes": [
+    { "label": "Machine Learning",     "value": 80 },
+    { "label": "NLP & LLM",            "value": 74 },
+    { "label": "Data Engineering",     "value": 76 },
+    { "label": "Backend & APIs",       "value": 75 },
+    { "label": "Mobile (Android)",     "value": 68 },
+    { "label": "Robotics", "value": 62 },
+    { "label": "Databases (NoSQL)",    "value": 76 }
+  ]
+}

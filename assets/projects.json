@@ -1,0 +1,25 @@
+{
+  "_comment": "Featured repos, in README order. Stars, forks and language come from the API on every run; description here overrides the repo's own.",
+  "projects": [
+    {
+      "repo": "NovaSpeak-Ingilizce-Kelime-Ogrenme-Projesi",
+      "title": "NovaSpeak",
+      "description": "AI-assisted Android app for learning English vocabulary for good: 6-stage spaced repetition, GPT-written stories, TTS and games."
+    },
+    {
+      "repo": "Akilli-Enerji-Yonetimi-ve-Tuketim-Tahmin-Projesi",
+      "title": "Smart Energy Management",
+      "description": "MongoDB-based IoT energy platform over 2M+ sensor rows: aggregation reports, Flask API, Streamlit dashboard and ML consumption forecasts."
+    },
+    {
+      "repo": "Integrated-Speech-to-Text-with-Speaker-Recognition-and-Chatbot-Development",
+      "title": "Speech-to-Text + Speaker ID",
+      "description": "Built during my AI Developer internship at Aksigorta: speech-to-text with speaker recognition, feeding a data-driven chatbot."
+    },
+    {
+      "repo": "Driverless-Metro-Simulation-with-AI-Route-Optimization-",
+      "title": "Driverless Metro Simulation",
+      "description": "Models a metro network and finds the fewest-transfer and fastest routes with graph search; visualised with Matplotlib."
+    }
+  ]
+}
