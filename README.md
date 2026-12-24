@@ -41,7 +41,7 @@ I like turning raw data into systems that actually do something useful.
 - 🏭 Previously interned as a **Computer Programmer at Toyota Motor Manufacturing Türkiye** (IoT, Toyota Production System) and as an **AI Developer at Aksigorta** (speech-to-text with speaker recognition and a chatbot).
 - 🤖 Working on **AI & machine learning**: forecasting, classification, NLP and LLM-powered features.
 - 🗄️ Building **data pipelines and APIs**: MongoDB, Flask, Node.js/Express and gRPC services.
-- 📱 Building **Flutter** apps at MotiveX, and shipped an AI-assisted **Android** app in Kotlin.
+- 📱 Building **Flutter** apps at MotiveX Intelligence, and shipped an AI-assisted **Android** app in Kotlin.
 - 🦾 Curious about **robotics and embedded systems**, where software meets the physical world.
 - 🌱 Always learning, building and shipping.
 
